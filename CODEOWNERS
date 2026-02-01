@@ -1,0 +1,17 @@
+# CyberOwl Cloud Monorepo: Code Owners
+
+# 1. The Guardians (Admins)
+*       @cyberowl/tech-leads
+
+# 2. Shared Libraries (Strict Review)
+libs/   @cyberowl/platform-team
+
+# 3. Service Ownership
+services/usb-inventory/    @cyberowl/team-edge
+services/greeter/          @cyberowl/team-core
+services/caller/           @cyberowl/team-core
+
+# 4. Critical Infra
+.github/      @cyberowl/devops
+Taskfile.yml  @cyberowl/devops
+go.work       @cyberowl/tech-leads

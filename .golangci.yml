@@ -10,7 +10,21 @@ linters:
     - unused
     - gosimple
     - ineffassign
+    - depguard  # <--- The Spaghetti Police
 
 linters-settings:
   staticcheck:
     checks: ["all"]
+  depguard:
+    rules:
+      main:
+        files:
+          - "$all"
+          - "!$test"
+        allow:
+          - $gostd
+          - github.com/cyberowl/cyberowl-cloud/libs  # Allowed
+          - github.com/cyberowl/cyberowl-cloud/services/${path_prefix_1} # Allowed (Self)
+        deny:
+          - pkg: github.com/cyberowl/cyberowl-cloud/services
+            desc: "Do not import other services! Use shared libs/protos instead."
