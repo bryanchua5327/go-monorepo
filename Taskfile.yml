@@ -1,0 +1,20 @@
+version: '3'
+
+tasks:
+  default:
+    cmds:
+      - task: list
+
+  list:
+    desc: List all available services
+    cmds:
+      - echo "Available Services:"
+      - ls services/
+
+  build:
+    desc: Build everything (or use specific service task)
+    cmds:
+      - echo "Run 'task services:NAME:build' to build a specific service."
+
+  # Placeholder for Phase 1
+  # services:usb:build: ...

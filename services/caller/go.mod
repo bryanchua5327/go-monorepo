@@ -1,0 +1,23 @@
+module github.com/cyberowl/cyberowl-cloud/services/caller
+
+go 1.24.12
+
+replace github.com/cyberowl/cyberowl-cloud/libs/protos => ../../libs/protos
+
+replace github.com/cyberowl/cyberowl-cloud/libs/utils => ../../libs/utils
+
+require (
+	github.com/cyberowl/cyberowl-cloud/libs/protos v0.0.0-00010101000000-000000000000
+	github.com/cyberowl/cyberowl-cloud/libs/utils v0.0.0-00010101000000-000000000000
+	google.golang.org/grpc v1.78.0
+)
+
+require (
+	github.com/grpc-ecosystem/grpc-gateway/v2 v2.27.7 // indirect
+	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
+	golang.org/x/text v0.33.0 // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20260128011058-8636f8732409 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260128011058-8636f8732409 // indirect
+	google.golang.org/protobuf v1.36.11 // indirect
+)
